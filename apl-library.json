@@ -1,20 +1,20 @@
 {
-  "name": "hwl_stdlib",
-  "package": "hwl-stdlib",
-  "version": "1.0.0",
-  "title": "مكتبة hwl_stdlib — مكتبة stdlib للغة APL للغة APL",
-  "description": "مكتبة stdlib للغة APL. كلمات عربية للغة APL تلف حزمة stdlib.",
-  "entry": "hwl_stdlib_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "hwl-stdlib"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "hwl_stdlib"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-hwl_stdlib"
+ "name": "hwl_stdlib",
+ "package": "hwl-stdlib",
+ "version": "1.0.0",
+ "title": "مكتبة hwl_stdlib للغة APL",
+ "description": "مكتبة stdlib للغة APL. كلمات عربية للغة APL تلف حزمة stdlib.",
+ "entry": "hwl_stdlib_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "hwl-stdlib"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "hwl_stdlib"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-hwl_stdlib"
 }
